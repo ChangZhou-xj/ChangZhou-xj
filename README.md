@@ -39,16 +39,27 @@
 
 ### 📊 GitHub 统计
 
-![Stats](https://github-readme-stats.vercel.app/api?username=ChangZhou-xj&show_icons=true&theme=city_lights)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ChangZhou-xj&layout=compact&theme=city_lights)
+![GitHub 关注者](https://img.shields.io/github/followers/ChangZhou-xj?style=flat-square&label=关注者&color=007ACC)
+![GitHub 仓库](https://img.shields.io/badge/公开仓库-7个-28A745?style=flat-square&logo=github)
 
 ---
 
 ### 📌 精选项目
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ChangZhou-xj&repo=xj-server&theme=city_lights)](https://github.com/ChangZhou-xj/xj-server)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ChangZhou-xj&repo=pass-scroll&theme=city_lights)](https://github.com/ChangZhou-xj/pass-scroll)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ChangZhou-xj&repo=performance-tool&theme=city_lights)](https://github.com/ChangZhou-xj/performance-tool)
+**[xj-server](https://github.com/ChangZhou-xj/xj-server)** — NestJS + MongoDB 后端服务  
+![Stars](https://img.shields.io/github/stars/ChangZhou-xj/xj-server?style=flat-square)
+![License](https://img.shields.io/github/license/ChangZhou-xj/xj-server?style=flat-square)
+![Top Lang](https://img.shields.io/github/languages/top/ChangZhou-xj/xj-server?style=flat-square&label=lang)
+
+**[pass-scroll](https://github.com/ChangZhou-xj/pass-scroll)** —  
+![Stars](https://img.shields.io/github/stars/ChangZhou-xj/pass-scroll?style=flat-square)
+![License](https://img.shields.io/github/license/ChangZhou-xj/pass-scroll?style=flat-square)
+![Top Lang](https://img.shields.io/github/languages/top/ChangZhou-xj/pass-scroll?style=flat-square&label=lang)
+
+**[performance-tool](https://github.com/ChangZhou-xj/performance-tool)** —  
+![Stars](https://img.shields.io/github/stars/ChangZhou-xj/performance-tool?style=flat-square)
+![License](https://img.shields.io/github/license/ChangZhou-xj/performance-tool?style=flat-square)
+![Top Lang](https://img.shields.io/github/languages/top/ChangZhou-xj/performance-tool?style=flat-square&label=lang)
 
 ---
 
